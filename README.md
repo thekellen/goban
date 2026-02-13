@@ -1,0 +1,2 @@
+# goban
+Go, in Go
